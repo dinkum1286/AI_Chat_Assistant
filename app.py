@@ -55,7 +55,7 @@ if user_input:
                     })
 
                 chat = client.chats.create(
-                    model="gemini-2.5-flash",
+                    model="gemini-3.5-flash",
                     history=history
                 )
 
