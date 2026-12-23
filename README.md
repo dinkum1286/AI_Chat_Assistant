@@ -36,4 +36,4 @@ Dinesh Kumar K
 
 B.E. Computer Science and Engineering
 
-Live Website : https://lnkd.in/dckfEnPz
+Live Website : https://generative-ai-module-3-khedpgdjrwxx7e8jdhqfnv.streamlit.app/
